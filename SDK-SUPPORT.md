@@ -15,8 +15,8 @@ setup, verified artifacts, release commands and post-publication checks.
 
 | Language | Package or module | Source version | Verified source | CI |
 | --- | --- | --- | --- | --- |
-| Python | `originchaindb` | `1.0.0rc1` | [`bd50928dc938`](https://github.com/originchaindb/originchaindb-python/tree/bd50928dc9382889ab5c541ecdb99335fb6f4728) | [Passed](https://github.com/originchaindb/originchaindb-python/actions/runs/41867600397) |
-| TypeScript / JavaScript | `originchaindb` | `1.0.0-rc.1` | [`909a992c4d44`](https://github.com/originchaindb/originchaindb/tree/909a992c4d44af447754710c2920f154ecbda276) | [Passed](https://github.com/originchaindb/originchaindb/actions/runs/41823527178) |
+| Python | `originchaindb` | `1.0.0rc1` | [`64805b5c519d`](https://github.com/originchaindb/originchaindb-python/tree/64805b5c519dc3969e26766b2352542be7d834b7) | [Passed](https://github.com/originchaindb/originchaindb-python/actions/runs/46729198865) |
+| TypeScript / JavaScript | `originchaindb` | `1.0.0-rc.1` | [`84e7dcd7b257`](https://github.com/originchaindb/originchaindb/tree/84e7dcd7b2574fa17ea064ff3e81fb07a21bdda6) | [Passed](https://github.com/originchaindb/originchaindb/actions/runs/46729825441) |
 | Go | `github.com/originchaindb/originchaindb-go` | `1.0.0-rc.1` source candidate | [`198c066dab66`](https://github.com/originchaindb/originchaindb-go/tree/198c066dab6678a65102a0f43640c52d860b4f5f) | [Passed](https://github.com/originchaindb/originchaindb-go/actions/runs/41823553618) |
 | Rust | `originchaindb` | `1.0.0-rc.1` | [`96132665a0ea`](https://github.com/originchaindb/originchaindb-rust/tree/96132665a0ea8822de8bf7b2ffd2bf3c8ed0d292) | [Passed](https://github.com/originchaindb/originchaindb-rust/actions/runs/41823577397) |
 | Java | `ai.originchain:originchaindb` | `1.0.0-rc.1` | [`475ded0442d1`](https://github.com/originchaindb/originchaindb-java/tree/475ded0442d1eb098c9aa338accda5554a69a955) | [Passed](https://github.com/originchaindb/originchaindb-java/actions/runs/41823605284) |
