@@ -17,8 +17,8 @@ The native version spellings below represent the same release candidate.
 
 | SDK | Source repository | Registry coordinate | Candidate version |
 | --- | --- | --- | --- |
-| Python | [originchaindb-python](https://github.com/originchaindb/originchaindb-python) | PyPI `originchain` | `1.0.0rc1` |
-| TypeScript / JavaScript | [originchaindb](https://github.com/originchaindb/originchaindb) | npm `@originchain/sdk` | `1.0.0-rc.1` |
+| Python | [originchaindb-python](https://github.com/originchaindb/originchaindb-python) | PyPI `originchaindb` | `1.0.0rc1` |
+| TypeScript / JavaScript | [originchaindb](https://github.com/originchaindb/originchaindb) | npm `originchaindb` | `1.0.0-rc.1` |
 | Go | [originchaindb-go](https://github.com/originchaindb/originchaindb-go) | `github.com/originchaindb/originchaindb-go` | Proposed tag `v1.0.0-rc.1` |
 | Rust | [originchaindb-rust](https://github.com/originchaindb/originchaindb-rust) | crates.io `originchaindb` | `1.0.0-rc.1` |
 | Java | [originchaindb-java](https://github.com/originchaindb/originchaindb-java) | Maven Central `ai.originchain:originchaindb` | `1.0.0-rc.1` |
@@ -38,8 +38,8 @@ publishing rights to a separate registry.
 
 | Registry | Required setup | Official instructions |
 | --- | --- | --- |
-| PyPI | Owner or maintainer access to `originchain`; configure a trusted publisher or a project-scoped API token. | [Trusted publishers](https://docs.pypi.org/trusted-publishers/adding-a-publisher/) |
-| npm | Permission to publish `@originchain/sdk` under the `originchain` scope; configure a trusted publisher or an authorized publishing credential. | [Trusted publishers](https://docs.npmjs.com/trusted-publishers/) |
+| PyPI | Owner or maintainer access to `originchaindb`; configure a trusted publisher or a project-scoped API token. | [Trusted publishers](https://docs.pypi.org/trusted-publishers/adding-a-publisher/) |
+| npm | Maintainer access to the unscoped package `originchaindb`; configure a trusted publisher or an authorized publishing credential. | [Trusted publishers](https://docs.npmjs.com/trusted-publishers/) |
 | Go | Existing write access to the public GitHub module repository; no separate registry account or upload token. | [Publishing modules](https://go.dev/doc/modules/publishing) |
 | crates.io | Account with a verified email and permission to publish the crate; configure registry authentication. | [First publication](https://doc.rust-lang.org/cargo/reference/publishing.html) |
 | Maven Central | Central Portal account, verified `ai.originchain` namespace, Portal publishing-token credentials, and an organization-controlled PGP signing key. | [Account](https://central.sonatype.org/register/central-portal/), [namespace](https://central.sonatype.org/register/namespace/), [token](https://central.sonatype.org/publish/generate-portal-token/), [signing](https://central.sonatype.org/publish/requirements/) |
@@ -130,7 +130,7 @@ gate, not in a routine build or pull-request job.
 
 ## Python to PyPI
 
-The distribution and import name are both `originchain`. CI supplies a wheel
+The distribution name is `originchaindb`; the import name stays `originchain`. CI supplies a wheel
 and source distribution. For the token-based operator path, obtain the
 authorized token through the secret manager and inject `TWINE_PASSWORD`;
 `TWINE_USERNAME` is `__token__`.
@@ -148,7 +148,7 @@ not publish the production package. [Python packaging instructions](https://pack
 
 ## TypeScript and JavaScript to npm
 
-Authenticate for `@originchain/sdk` through the configured trusted publisher or
+Authenticate for `originchaindb` through the configured trusted publisher or
 approved npm credential. An environment variable alone does not configure npm
 token authentication; use the registry's supported CLI/CI authentication setup.
 Publish the verified tarball and keep the candidate on the `next` distribution
@@ -290,8 +290,8 @@ Use the repository README for native runtime requirements and client setup.
 
 | SDK | Install or resolve the exact candidate |
 | --- | --- |
-| Python | `python -m pip install --no-cache-dir "originchain==1.0.0rc1"` in a new virtual environment |
-| TypeScript / JavaScript | `npm install --save-exact @originchain/sdk@1.0.0-rc.1` in a new npm project |
+| Python | `python -m pip install --no-cache-dir "originchaindb==1.0.0rc1"` in a new virtual environment |
+| TypeScript / JavaScript | `npm install --save-exact originchaindb@1.0.0-rc.1` in a new npm project |
 | Go | `go get github.com/originchaindb/originchaindb-go@v1.0.0-rc.1` in a new Go module |
 | Rust | `cargo add originchaindb@=1.0.0-rc.1` in a new Cargo project |
 | Java | Add Maven dependency `ai.originchain:originchaindb:1.0.0-rc.1`; resolve using an empty local Maven repository |

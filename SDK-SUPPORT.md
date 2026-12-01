@@ -15,8 +15,8 @@ setup, verified artifacts, release commands and post-publication checks.
 
 | Language | Package or module | Source version | Verified source | CI |
 | --- | --- | --- | --- | --- |
-| Python | `originchain` | `1.0.0rc1` | [`bd50928dc938`](https://github.com/originchaindb/originchaindb-python/tree/bd50928dc9382889ab5c541ecdb99335fb6f4728) | [Passed](https://github.com/originchaindb/originchaindb-python/actions/runs/41867600397) |
-| TypeScript / JavaScript | `@originchain/sdk` | `1.0.0-rc.1` | [`909a992c4d44`](https://github.com/originchaindb/originchaindb/tree/909a992c4d44af447754710c2920f154ecbda276) | [Passed](https://github.com/originchaindb/originchaindb/actions/runs/41823527178) |
+| Python | `originchaindb` | `1.0.0rc1` | [`bd50928dc938`](https://github.com/originchaindb/originchaindb-python/tree/bd50928dc9382889ab5c541ecdb99335fb6f4728) | [Passed](https://github.com/originchaindb/originchaindb-python/actions/runs/41867600397) |
+| TypeScript / JavaScript | `originchaindb` | `1.0.0-rc.1` | [`909a992c4d44`](https://github.com/originchaindb/originchaindb/tree/909a992c4d44af447754710c2920f154ecbda276) | [Passed](https://github.com/originchaindb/originchaindb/actions/runs/41823527178) |
 | Go | `github.com/originchaindb/originchaindb-go` | `1.0.0-rc.1` source candidate | [`198c066dab66`](https://github.com/originchaindb/originchaindb-go/tree/198c066dab6678a65102a0f43640c52d860b4f5f) | [Passed](https://github.com/originchaindb/originchaindb-go/actions/runs/41823553618) |
 | Rust | `originchaindb` | `1.0.0-rc.1` | [`96132665a0ea`](https://github.com/originchaindb/originchaindb-rust/tree/96132665a0ea8822de8bf7b2ffd2bf3c8ed0d292) | [Passed](https://github.com/originchaindb/originchaindb-rust/actions/runs/41823577397) |
 | Java | `ai.originchain:originchaindb` | `1.0.0-rc.1` | [`475ded0442d1`](https://github.com/originchaindb/originchaindb-java/tree/475ded0442d1eb098c9aa338accda5554a69a955) | [Passed](https://github.com/originchaindb/originchaindb-java/actions/runs/41823605284) |
@@ -24,7 +24,7 @@ setup, verified artifacts, release commands and post-publication checks.
 | PHP | `originchain/originchaindb` | Composer development branch | [`c1f568c25579`](https://github.com/originchaindb/originchaindb-php/tree/c1f568c25579d3fbabf297915d38f1a04b6315e1) | [Passed](https://github.com/originchaindb/originchaindb-php/actions/runs/41823661519) |
 | Ruby | `originchaindb` | `1.0.0.rc.1` | [`6a99f36dda52`](https://github.com/originchaindb/originchaindb-ruby/tree/6a99f36dda5285924d5862fdda3c22d230b4f1db) | [Passed](https://github.com/originchaindb/originchaindb-ruby/actions/runs/41823678751) |
 
-Python's import remains `originchain`; the TypeScript SDK also supports
+Python's import remains `originchain`. PyPI `originchain` and npm `@originchain/sdk` are the previous package names, and `originchaindb` 0.1.x on both registries is an older generated client with a different API; the TypeScript SDK also supports
 JavaScript. Ruby uses the normalized gem version shown above. PHP has no
 published candidate tag. Go's candidate label is not a published module tag;
 use the commit-based installation in its README.
