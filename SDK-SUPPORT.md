@@ -1,14 +1,33 @@
 # OriginChainDB SDK support
 
-Updated **4 November 2026**. This matrix covers the eight public SDK source
+Updated **8 December 2026**. This matrix covers the eight public SDK source
 candidates below. Use each repository's README for installation, connection
 settings, runnable examples, and language-specific behavior.
 
+## Registry releases
+
+These release candidates were published on **8 December 2026** by each
+repository's gated `release.yml` workflow. Each published exactly the build that
+CI verified on `main`, after checking its signed provenance, and then installed
+it from the registry in a fresh project.
+
+| Language | Registry | Install | Released commit | Release run |
+| --- | --- | --- | --- | --- |
+| Python | [PyPI](https://pypi.org/project/originchaindb/1.0.0rc1/) | `pip install "originchaindb==1.0.0rc1"` | [`00426ab58a5e`](https://github.com/originchaindb/originchaindb-python/tree/00426ab58a5e6ca099f3dac2d1994faf61318109) | [Release to PyPI #1](https://github.com/originchaindb/originchaindb-python/actions/runs/47706774891) |
+| Go | [Go module proxy](https://pkg.go.dev/github.com/originchaindb/originchaindb-go@v1.0.0-rc.1) | `go get github.com/originchaindb/originchaindb-go@v1.0.0-rc.1` | [`02abffcd80a3`](https://github.com/originchaindb/originchaindb-go/tree/02abffcd80a30e4ac4a9f7579b60e6bd41c6b09e) | [Release Go module tag #1](https://github.com/originchaindb/originchaindb-go/actions/runs/47706991278) |
+| PHP | [Packagist](https://packagist.org/packages/originchain/originchaindb) | `composer require "originchain/originchaindb:1.0.0-rc.1"` | [`92d3dbde88a9`](https://github.com/originchaindb/originchaindb-php/tree/92d3dbde88a9859694d22501329b733446076885) | [Release PHP package tag #1](https://github.com/originchaindb/originchaindb-php/actions/runs/47707048585) |
+
+Each released commit differs from the verified source in the next table only in
+`SECURITY.md`, the release workflow and, for Python, the author contact address in
+`pyproject.toml`. The TypeScript / JavaScript, Rust, Java, C# / .NET and Ruby SDKs
+are not yet published to their registries; use their README's source installation.
+
 ## Source versions and verification
 
-Package publication is paused. These versions describe source candidates;
-they do not indicate that a matching package is available on a registry.
-Use the README's source-install instructions and pin a reviewed commit.
+These versions describe the qualified source candidates. A registry package is
+available only where it is listed under [Registry releases](#registry-releases);
+for the other SDKs, use the README's source-install instructions and pin a
+reviewed commit.
 
 Maintainers: follow the [SDK publishing guide](SDK-PUBLISHING.md) for registry
 setup, verified artifacts, release commands and post-publication checks.
@@ -25,9 +44,8 @@ setup, verified artifacts, release commands and post-publication checks.
 | Ruby | `originchaindb` | `1.0.0.rc.1` | [`6a99f36dda52`](https://github.com/originchaindb/originchaindb-ruby/tree/6a99f36dda5285924d5862fdda3c22d230b4f1db) | [Passed](https://github.com/originchaindb/originchaindb-ruby/actions/runs/41823678751) |
 
 Python's import remains `originchain`. PyPI `originchain` and npm `@originchain/sdk` are the previous package names, and `originchaindb` 0.1.x on both registries is an older generated client with a different API; the TypeScript SDK also supports
-JavaScript. Ruby uses the normalized gem version shown above. PHP has no
-published candidate tag. Go's candidate label is not a published module tag;
-use the commit-based installation in its README.
+JavaScript. Ruby uses the normalized gem version shown above. PHP and Go are
+published as the `v1.0.0-rc.1` tag; see [Registry releases](#registry-releases).
 
 ## Runtime coverage
 
@@ -142,7 +160,7 @@ does not manage control-plane sessions or promise uninterrupted rotation.
 This qualification covers canonical table grants and read-only tokens on the
 tested deployment. It is not a general security certification, a statement that
 all row-policy expressions are supported, or a guarantee for writes under RLS.
-Package publication remains paused.
+Registry releases are listed [above](#registry-releases).
 
 ## Pinned engine revisions and recovery
 
@@ -232,8 +250,8 @@ drops, and failed its offered-load target.
 
 This is a bounded integration result at the stated workload and client location.
 It does not establish server saturation capacity, a production latency objective,
-or resolution of the earlier Windows-path failures. Package publication remains
-paused.
+or resolution of the earlier Windows-path failures. Registry releases are listed
+[above](#registry-releases).
 
 ## Repeatable qualification workflow
 
@@ -260,8 +278,8 @@ unconfirmed revocation, dropped requests and failed cleanup block qualification.
 Credentials use a one-use encrypted handoff and are excluded from retained
 reports. The operator also checks the serving process before and after the run.
 
-This workflow does **not** publish packages. Publication remains paused, and
-broader production readiness still requires the engine security fixes to be
+This workflow does **not** publish packages. Registry releases are listed
+[above](#registry-releases), and broader production readiness still requires the engine security fixes to be
 verified on an approved deployed build. The scoped policy tests above do not
 replace that verification or resolve the historical Windows soak failures.
 
