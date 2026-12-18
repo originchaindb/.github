@@ -8,6 +8,15 @@ examples.
 
 [Website](https://originchaindb.com/) | [Documentation](https://originchaindb.com/docs/) | [MCP server](https://github.com/originchaindb/mcp-server) | [SDK support](https://github.com/originchaindb/.github/blob/main/SDK-SUPPORT.md)
 
+## Try multimodal search
+
+Explore [text-to-image search in OriginChainDB](https://github.com/originchaindb/multimodal-retrieval-lab).
+CLIP produces the embeddings. OriginChainDB searches the supplied vectors and filters by collection.
+The [offline demo](https://github.com/originchaindb/multimodal-retrieval-lab/releases/latest)
+shows what happens when the object is missing or when an application filters too few results.
+Follow the [Academy lesson](https://originchaindb.com/academy/#3502)
+or [check the recorded results](https://github.com/originchaindb/multimodal-retrieval-lab/blob/main/verification/local-result.json).
+
 ## Choose your SDK
 
 Every README includes installation, a first query, error handling, and a complete
