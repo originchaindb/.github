@@ -47,12 +47,11 @@ checkpoints, cancellation, and recovery in each language.
 | PHP | [PHP SDK](https://github.com/originchaindb/originchaindb-php#installation) |
 | Ruby | [Ruby SDK](https://github.com/originchaindb/originchaindb-ruby#installation) |
 
-**Published registry releases.** Python `1.0.1`, Go `v1.0.0-rc.1` and PHP `1.0.0-rc.1` are published:
+**Published registry releases.** Python `1.0.1`, TypeScript/JavaScript `@originchain-db/sdk` `1.0.0`, Go `v1.0.0-rc.1` and PHP `1.0.0-rc.1` are published:
 `pip install "originchaindb==1.0.1"`,
+`npm install @originchain-db/sdk@1.0.0` (or `npm install github:originchaindb/originchaindb`),
 `go get github.com/originchaindb/originchaindb-go@v1.0.0-rc.1` and
-`composer require "originchain/originchaindb:1.0.0-rc.1"`. The other SDKs are not
-yet published as 1.0 releases on their registries; install them from source using their README. Existing
-older `0.1.x` packages on npm can have a different API, so follow the README installation instructions. Exact versions, released and verified commits, and CI results are in the
+`composer require "originchain/originchaindb:1.0.0-rc.1"`. The other SDKs can be installed from source using their README. Exact versions, released and verified commits, and CI results are in the
 [support matrix](https://github.com/originchaindb/.github/blob/main/SDK-SUPPORT.md).
 
 ## Connect an AI assistant (MCP)
@@ -106,11 +105,16 @@ examples in every language, including schema setup and expected result fields.
 
 | Integration | Install / Package | Repository |
 | --- | --- | --- |
+| Cross-platform CLI (`oc` — SQL, Cypher, Vector, FTS, ES, Schema, CDC & Docs) | `npx @originchain-db/cli` / `npm i -g @originchain-db/cli` | [cli](https://github.com/originchaindb/cli) |
+| Official GitHub Action for CI/CD workflows | `uses: originchaindb/setup-cli@v1` | [setup-cli](https://github.com/originchaindb/setup-cli) |
 | 1-command project scaffolder (Next.js Hybrid RAG, FastAPI Multi-Modal, TypeScript CDC + Graph, MCP Agent) | `npx create-originchaindb@latest` | [create-originchaindb](https://github.com/originchaindb/create-originchaindb) |
-| Flagship 4-in-1 Hybrid GraphRAG reference app (SQL + BM25 + HNSW + Cypher + CDC) | `git clone` (`npm run demo`) | [hybrid-graphrag-copilot](https://github.com/originchaindb/hybrid-graphrag-copilot) |
+| Vercel AI SDK tools & Hybrid GraphRAG retriever (TypeScript) | `npm install @originchain-db/vercel-ai` | [vercel-ai-originchaindb](https://github.com/originchaindb/vercel-ai-originchaindb) |
 | LangChain unified integration (`VectorStore`, `GraphStore`, `ChatMessageHistory`, `HybridRetriever`) | `pip install langchain-originchaindb` | [langchain-originchaindb](https://github.com/originchaindb/langchain-originchaindb) |
 | LlamaIndex unified integration (`VectorStore` + `HYBRID` RRF + `PropertyGraphStore`) | `pip install llama-index-originchaindb` | [llama-index-originchaindb](https://github.com/originchaindb/llama-index-originchaindb) |
-| MCP server (SQL, openCypher graph, vector, full-text, schema & zero-credential docs tools) | `npx @originchain-db/mcp-server@0.5.0` | [mcp-server](https://github.com/originchaindb/mcp-server) |
+| MCP server (Official MCP Registry `io.github.originchaindb/mcp-server`, SQL, Graph, Vector, FTS & zero-credential Docs) | `npx @originchain-db/mcp-server@0.5.0` | [mcp-server](https://github.com/originchaindb/mcp-server) |
+| Flagship 4-in-1 Hybrid GraphRAG reference app (SQL + BM25 + HNSW + Cypher + CDC) | `git clone` (`npm run demo`) | [hybrid-graphrag-copilot](https://github.com/originchaindb/hybrid-graphrag-copilot) |
+| ORM Compatibility Kit (Drizzle ORM, Prisma, SQLAlchemy 2.0, Django 5.2) | `git clone` (`npm test` & `pytest`) | [orm-compatibility-kit](https://github.com/originchaindb/orm-compatibility-kit) |
+| 4-Databases-to-1 Migration & ACID Parity Verifier | `git clone` (`npm run migrate:demo`) | [migrate-4-databases-to-1](https://github.com/originchaindb/migrate-4-databases-to-1) |
 
 ## Support and contributions
 
