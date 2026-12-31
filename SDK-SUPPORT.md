@@ -1,30 +1,28 @@
 # OriginChainDB SDK support
 
-Updated **8 December 2026**. This matrix covers the eight public SDK source
-candidates below. Use each repository's README for installation, connection
-settings, runnable examples, and language-specific behavior.
+Updated **31 December 2026**. This matrix covers the eight public SDKs below.
+Use each repository's README for installation, connection settings, runnable
+examples, and language-specific behavior.
 
 ## Registry releases
 
-These release candidates were published on **8 December 2026** by each
-repository's gated `release.yml` workflow. Each published exactly the build that
-CI verified on `main`, after checking its signed provenance, and then installed
-it from the registry in a fresh project.
+These releases were published by each repository's gated `release.yml`
+workflow. Each published the exact build verified by CI on `main`, after
+checking its signed provenance, and then installed it from the registry in a
+fresh project.
 
 | Language | Registry | Install | Released commit | Release run |
 | --- | --- | --- | --- | --- |
-| Python | [PyPI](https://pypi.org/project/originchaindb/1.0.0rc1/) | `pip install "originchaindb==1.0.0rc1"` | [`00426ab58a5e`](https://github.com/originchaindb/originchaindb-python/tree/00426ab58a5e6ca099f3dac2d1994faf61318109) | [Release to PyPI #1](https://github.com/originchaindb/originchaindb-python/actions/runs/47706774891) |
+| Python | [PyPI](https://pypi.org/project/originchaindb/1.0.1/) | `pip install "originchaindb==1.0.1"` | [`7ea550059486`](https://github.com/originchaindb/originchaindb-python/tree/7ea55005948653ccbec73786f34620c6aa6e73d8) | [Release to PyPI #3](https://github.com/originchaindb/originchaindb-python/actions/runs/49138481368) |
 | Go | [Go module proxy](https://pkg.go.dev/github.com/originchaindb/originchaindb-go@v1.0.0-rc.1) | `go get github.com/originchaindb/originchaindb-go@v1.0.0-rc.1` | [`02abffcd80a3`](https://github.com/originchaindb/originchaindb-go/tree/02abffcd80a30e4ac4a9f7579b60e6bd41c6b09e) | [Release Go module tag #1](https://github.com/originchaindb/originchaindb-go/actions/runs/47706991278) |
 | PHP | [Packagist](https://packagist.org/packages/originchain/originchaindb) | `composer require "originchain/originchaindb:1.0.0-rc.1"` | [`92d3dbde88a9`](https://github.com/originchaindb/originchaindb-php/tree/92d3dbde88a9859694d22501329b733446076885) | [Release PHP package tag #1](https://github.com/originchaindb/originchaindb-php/actions/runs/47707048585) |
 
-Each released commit differs from the verified source in the next table only in
-`SECURITY.md`, the release workflow and, for Python, the author contact address in
-`pyproject.toml`. The TypeScript / JavaScript, Rust, Java, C# / .NET and Ruby SDKs
-are not yet published to their registries; use their README's source installation.
+The TypeScript / JavaScript, Rust, Java, C# / .NET and Ruby SDKs are not yet
+published to their registries as 1.0 releases; use their README's source installation.
 
 ## Source versions and verification
 
-These versions describe the qualified source candidates. A registry package is
+These versions describe the verified `main` source commits. A registry package is
 available only where it is listed under [Registry releases](#registry-releases);
 for the other SDKs, use the README's source-install instructions and pin a
 reviewed commit.
@@ -34,14 +32,14 @@ setup, verified artifacts, release commands and post-publication checks.
 
 | Language | Package or module | Source version | Verified source | CI |
 | --- | --- | --- | --- | --- |
-| Python | `originchaindb` | `1.0.0rc1` | [`64805b5c519d`](https://github.com/originchaindb/originchaindb-python/tree/64805b5c519dc3969e26766b2352542be7d834b7) | [Passed](https://github.com/originchaindb/originchaindb-python/actions/runs/46729198865) |
-| TypeScript / JavaScript | `originchaindb` | `1.0.0-rc.1` | [`84e7dcd7b257`](https://github.com/originchaindb/originchaindb/tree/84e7dcd7b2574fa17ea064ff3e81fb07a21bdda6) | [Passed](https://github.com/originchaindb/originchaindb/actions/runs/46729825441) |
-| Go | `github.com/originchaindb/originchaindb-go` | `1.0.0-rc.1` source candidate | [`198c066dab66`](https://github.com/originchaindb/originchaindb-go/tree/198c066dab6678a65102a0f43640c52d860b4f5f) | [Passed](https://github.com/originchaindb/originchaindb-go/actions/runs/41823553618) |
-| Rust | `originchaindb` | `1.0.0-rc.1` | [`96132665a0ea`](https://github.com/originchaindb/originchaindb-rust/tree/96132665a0ea8822de8bf7b2ffd2bf3c8ed0d292) | [Passed](https://github.com/originchaindb/originchaindb-rust/actions/runs/41823577397) |
+| Python | `originchaindb` | `1.0.1` | [`7ea550059486`](https://github.com/originchaindb/originchaindb-python/tree/7ea55005948653ccbec73786f34620c6aa6e73d8) | [Passed](https://github.com/originchaindb/originchaindb-python/actions/runs/49137916154) |
+| TypeScript / JavaScript | `originchaindb` | `1.0.0` | [`e65cf8ac0225`](https://github.com/originchaindb/originchaindb/tree/e65cf8ac022590748efb7b4fa7a5774639abbdc8) | [Passed](https://github.com/originchaindb/originchaindb/actions/runs/49137928125) |
+| Go | `github.com/originchaindb/originchaindb-go` | `1.0.0-rc.1` | [`02abffcd80a3`](https://github.com/originchaindb/originchaindb-go/tree/02abffcd80a30e4ac4a9f7579b60e6bd41c6b09e) | [Passed](https://github.com/originchaindb/originchaindb-go/actions/runs/47705948185) |
+| Rust | `originchaindb` | `1.0.0-rc.1` | [`0527350c0389`](https://github.com/originchaindb/originchaindb-rust/tree/0527350c0389ad9a1faf991b6886fc15fa0ed073) | [Passed](https://github.com/originchaindb/originchaindb-rust/actions/runs/46756840298) |
 | Java | `ai.originchain:originchaindb` | `1.0.0-rc.1` | [`475ded0442d1`](https://github.com/originchaindb/originchaindb-java/tree/475ded0442d1eb098c9aa338accda5554a69a955) | [Passed](https://github.com/originchaindb/originchaindb-java/actions/runs/41823605284) |
-| C# / .NET | `OriginChainDB` | `1.0.0-rc.1` | [`45822b1d0954`](https://github.com/originchaindb/originchaindb-csharp/tree/45822b1d0954ad48a9a281ed51d24d63286f6616) | [Passed](https://github.com/originchaindb/originchaindb-csharp/actions/runs/41823633292) |
-| PHP | `originchain/originchaindb` | Composer development branch | [`c1f568c25579`](https://github.com/originchaindb/originchaindb-php/tree/c1f568c25579d3fbabf297915d38f1a04b6315e1) | [Passed](https://github.com/originchaindb/originchaindb-php/actions/runs/41823661519) |
-| Ruby | `originchaindb` | `1.0.0.rc.1` | [`6a99f36dda52`](https://github.com/originchaindb/originchaindb-ruby/tree/6a99f36dda5285924d5862fdda3c22d230b4f1db) | [Passed](https://github.com/originchaindb/originchaindb-ruby/actions/runs/41823678751) |
+| C# / .NET | `OriginChainDB` | `1.0.0-rc.1` | [`1c7bc073c9bf`](https://github.com/originchaindb/originchaindb-csharp/tree/1c7bc073c9bf9c40cbea391356be0f2ff28f9966) | [Passed](https://github.com/originchaindb/originchaindb-csharp/actions/runs/46756889995) |
+| PHP | `originchain/originchaindb` | Composer development branch | [`fc9786723647`](https://github.com/originchaindb/originchaindb-php/tree/fc9786723647e4512ea6c999a4cc63d984c1c2dd) | [Passed](https://github.com/originchaindb/originchaindb-php/actions/runs/47910994245) |
+| Ruby | `originchaindb` | `1.0.0.rc.1` | [`b727cc33de4c`](https://github.com/originchaindb/originchaindb-ruby/tree/b727cc33de4c4d0954a79fb901d67aaa08d98b7b) | [Passed](https://github.com/originchaindb/originchaindb-ruby/actions/runs/48058291334) |
 
 Python's import remains `originchain`. PyPI `originchain` and npm `@originchain/sdk` are the previous package names, and `originchaindb` 0.1.x on both registries is an older generated client with a different API; the TypeScript SDK also supports
 JavaScript. Ruby uses the normalized gem version shown above. PHP and Go are
@@ -346,9 +344,9 @@ or dispatched in this verification run.
 
 | Project | Scope | Compatibility status |
 | --- | --- | --- |
-| [LangChain](https://github.com/originchaindb/langchain-originchain) | Python vector-store adapter | `0.2.0rc1` unpublished source; rebuilt Python SDK `1.0.0rc1`; [verified commit](https://github.com/originchaindb/langchain-originchain/tree/a5a727985d6178b72d7c00f7f04f0d2730a12b8d); [CI](https://github.com/originchaindb/langchain-originchain/actions/runs/41744979600); proprietary license |
-| [LlamaIndex](https://github.com/originchaindb/llama-index-vector-stores-originchain) | Python vector-store adapter | `0.2.0rc1` unpublished source; rebuilt Python SDK `1.0.0rc1`; [verified commit](https://github.com/originchaindb/llama-index-vector-stores-originchain/tree/eebe7433b5617353e010020013610dc6c3ef76eb); [CI](https://github.com/originchaindb/llama-index-vector-stores-originchain/actions/runs/41745009994); proprietary license |
-| [MCP server](https://github.com/originchaindb/mcp-server) | SQL, read-only graph (Cypher), vector search, full-text search, and schema discovery over stdio; Node 20+ | Published on npm as [`@originchain-db/mcp-server`](https://www.npmjs.com/package/@originchain-db/mcp-server) `0.4.0`; tested in its own CI on Node 20, 22 and 24, not in the eight-SDK checks above; MIT license |
+| [LangChain](https://github.com/originchaindb/langchain-originchain) | Python vector-store adapter | `0.2.0rc1` unpublished source; Python SDK `originchaindb>=1.0.0rc1,<2`; [verified commit `3a11d8a789ba`](https://github.com/originchaindb/langchain-originchain/tree/3a11d8a789ba1f6dc4f6d7e389000960bc07fff4); [CI](https://github.com/originchaindb/langchain-originchain/actions/runs/46756945498); proprietary license |
+| [LlamaIndex](https://github.com/originchaindb/llama-index-vector-stores-originchain) | Python vector-store adapter | `0.2.0rc1` unpublished source; Python SDK `originchaindb>=1.0.0rc1,<2`; [verified commit `563daea3725b`](https://github.com/originchaindb/llama-index-vector-stores-originchain/tree/563daea3725b8529167e913484bf2a1d8991b90c); [CI](https://github.com/originchaindb/llama-index-vector-stores-originchain/actions/runs/46756970149); proprietary license |
+| [MCP server](https://github.com/originchaindb/mcp-server) | SQL, read-only graph (Cypher), vector search, full-text search, and schema discovery over stdio; Node 20+ | Published on npm as [`@originchain-db/mcp-server`](https://www.npmjs.com/package/@originchain-db/mcp-server) `0.4.1` ([verified commit `4370ec1146ff`](https://github.com/originchaindb/mcp-server/tree/4370ec1146ff9139355ade4b2e874e7419e72701), [CI](https://github.com/originchaindb/mcp-server/actions/runs/51946107477)); tested in its own CI on Node 20, 22 and 24, not in the eight-SDK checks above; MIT license |
 
 Follow each integration's own README for installation, permissions, and
 limitations. This matrix does not certify additional language clients or mobile
