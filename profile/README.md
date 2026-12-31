@@ -6,7 +6,19 @@ Build with the official OriginChainDB SDKs. Each SDK follows its language's
 conventions and shares the same core operations, connection settings, and
 examples.
 
-[Website](https://originchaindb.com/) | [Documentation](https://originchaindb.com/docs/) | [MCP server](https://github.com/originchaindb/mcp-server) | [SDK support](https://github.com/originchaindb/.github/blob/main/SDK-SUPPORT.md)
+[Website](https://originchaindb.com/) | [Documentation](https://originchaindb.com/docs/) | [Interactive Playground](https://originchaindb.com/playground/) | [MCP server](https://github.com/originchaindb/mcp-server) | [4-in-1 GraphRAG Showcase](https://github.com/originchaindb/hybrid-graphrag-copilot) | [SDK support](https://github.com/originchaindb/.github/blob/main/SDK-SUPPORT.md)
+
+## Scaffold a multi-modal app in one command
+
+Generate a ready-to-run starter combining SQL, HNSW vector search, Elasticsearch-compatible BM25 search, openCypher graph queries, CDC streaming, or MCP agent workflows:
+
+```sh
+npx --yes github:originchaindb/create-originchaindb my-app
+# or from npm:
+npx create-originchaindb@latest my-app
+```
+
+Explore the flagship **"4 Databases Replaced by 1 Engine"** reference architecture in [hybrid-graphrag-copilot](https://github.com/originchaindb/hybrid-graphrag-copilot) (replacing PostgreSQL + Elasticsearch + Vector DB + Neo4j in a single ACID OriginChainDB instance).
 
 ## Try multimodal search
 
@@ -46,10 +58,11 @@ older `0.1.x` packages on npm can have a different API, so follow the README ins
 ## Connect an AI assistant (MCP)
 
 The [OriginChainDB MCP server](https://github.com/originchaindb/mcp-server) lets Claude, Cursor, VS Code
-and other MCP clients query your database with SQL, read-only graph, vector and full-text tools.
+and other MCP clients query your database with SQL, read-only graph, vector and full-text tools, plus
+zero-credential live documentation and `llms-*.txt` corpus tools (`oc_docs_search` and `oc_docs_read`).
 Install it from npm as [`@originchain-db/mcp-server`](https://www.npmjs.com/package/@originchain-db/mcp-server),
-or use the one-click Cursor and VS Code links in its README. It needs two values: `OC_URL` and an
-access token in `OC_TOKEN`. Setup for each client: [MCP guide](https://originchaindb.com/docs/integrations/mcp).
+or use the one-click Cursor and VS Code links in its README. Database tools need two values: `OC_URL` and an
+access token in `OC_TOKEN` (omit both for zero-credential documentation mode). Setup for each client: [MCP guide](https://originchaindb.com/docs/integrations/mcp).
 
 ## Connect and run a query
 
@@ -91,17 +104,13 @@ examples in every language, including schema setup and expected result fields.
 
 ## Integrations and tools
 
-| Integration | Repository |
-| --- | --- |
-| LangChain vector store | [langchain-originchain](https://github.com/originchaindb/langchain-originchain) |
-| LlamaIndex vector store | [llama-index-vector-stores-originchain](https://github.com/originchaindb/llama-index-vector-stores-originchain) |
-| MCP server for SQL, vector search, full-text search, and schema discovery | [mcp-server](https://github.com/originchaindb/mcp-server) |
-
-The LangChain and LlamaIndex source candidates are verified with the rebuilt
-Python SDK, including real-database add/search/delete checks. They retain their
-proprietary licenses and have separate installation requirements. See the
-[SDK support matrix](https://github.com/originchaindb/.github/blob/main/SDK-SUPPORT.md) for exact commits, CI coverage, and package
-availability; follow each integration's README and license.
+| Integration | Install / Package | Repository |
+| --- | --- | --- |
+| 1-command project scaffolder (Next.js Hybrid RAG, FastAPI Multi-Modal, TypeScript CDC + Graph, MCP Agent) | `npx create-originchaindb@latest` | [create-originchaindb](https://github.com/originchaindb/create-originchaindb) |
+| Flagship 4-in-1 Hybrid GraphRAG reference app (SQL + BM25 + HNSW + Cypher + CDC) | `git clone` (`npm run demo`) | [hybrid-graphrag-copilot](https://github.com/originchaindb/hybrid-graphrag-copilot) |
+| LangChain unified integration (`VectorStore`, `GraphStore`, `ChatMessageHistory`, `HybridRetriever`) | `pip install langchain-originchaindb` | [langchain-originchaindb](https://github.com/originchaindb/langchain-originchaindb) |
+| LlamaIndex unified integration (`VectorStore` + `HYBRID` RRF + `PropertyGraphStore`) | `pip install llama-index-originchaindb` | [llama-index-originchaindb](https://github.com/originchaindb/llama-index-originchaindb) |
+| MCP server (SQL, openCypher graph, vector, full-text, schema & zero-credential docs tools) | `npx @originchain-db/mcp-server@0.5.0` | [mcp-server](https://github.com/originchaindb/mcp-server) |
 
 ## Support and contributions
 
