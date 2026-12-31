@@ -35,13 +35,12 @@ checkpoints, cancellation, and recovery in each language.
 | PHP | [PHP SDK](https://github.com/originchaindb/originchaindb-php#installation) |
 | Ruby | [Ruby SDK](https://github.com/originchaindb/originchaindb-ruby#installation) |
 
-**1.0 release candidates.** Python, Go and PHP are published:
-`pip install "originchaindb==1.0.0rc1"`,
+**Published registry releases.** Python `1.0.1`, Go `v1.0.0-rc.1` and PHP `1.0.0-rc.1` are published:
+`pip install "originchaindb==1.0.1"`,
 `go get github.com/originchaindb/originchaindb-go@v1.0.0-rc.1` and
 `composer require "originchain/originchaindb:1.0.0-rc.1"`. The other SDKs are not
-yet on their registries; install them from source using their README. Existing
-registry packages under these names can have a different API, so pin the version
-shown. Exact versions, released and verified commits, and CI results are in the
+yet published as 1.0 releases on their registries; install them from source using their README. Existing
+older `0.1.x` packages on npm can have a different API, so follow the README installation instructions. Exact versions, released and verified commits, and CI results are in the
 [support matrix](https://github.com/originchaindb/.github/blob/main/SDK-SUPPORT.md).
 
 ## Connect an AI assistant (MCP)
