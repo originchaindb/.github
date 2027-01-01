@@ -6,7 +6,7 @@ Build with the official OriginChainDB SDKs. Each SDK follows its language's
 conventions and shares the same core operations, connection settings, and
 examples.
 
-[Website](https://originchaindb.com/) | [Documentation](https://originchaindb.com/docs/) | [Interactive Playground](https://originchaindb.com/playground/) | [MCP server](https://github.com/originchaindb/mcp-server) | [4-in-1 GraphRAG Showcase](https://github.com/originchaindb/hybrid-graphrag-copilot) | [SDK support](https://github.com/originchaindb/.github/blob/main/SDK-SUPPORT.md)
+[Website](https://originchaindb.com/) | [Documentation](https://originchaindb.com/docs/) | [Interactive Playground](https://originchaindb.com/playground/) | [MCP server](https://github.com/originchaindb/mcp-server) | [Agent skills](https://github.com/originchaindb/agent-skills) | [4-in-1 GraphRAG Showcase](https://github.com/originchaindb/hybrid-graphrag-copilot) | [SDK support](https://github.com/originchaindb/.github/blob/main/SDK-SUPPORT.md)
 
 ## Scaffold a multi-modal app in one command
 
@@ -112,6 +112,7 @@ examples in every language, including schema setup and expected result fields.
 | LangChain unified integration (`VectorStore`, `GraphStore`, `ChatMessageHistory`, `HybridRetriever`) | `pip install langchain-originchaindb` | [langchain-originchaindb](https://github.com/originchaindb/langchain-originchaindb) |
 | LlamaIndex unified integration (`VectorStore` + `HYBRID` RRF + `PropertyGraphStore`) | `pip install llama-index-originchaindb` | [llama-index-originchaindb](https://github.com/originchaindb/llama-index-originchaindb) |
 | MCP server (Official MCP Registry `io.github.originchaindb/mcp-server`, SQL, Graph, Vector, FTS & zero-credential Docs) | `npx @originchain-db/mcp-server@0.5.0` | [mcp-server](https://github.com/originchaindb/mcp-server) |
+| Official AI coding agent skills (`SKILL.md`, `AGENTS.md` & Cursor rules for SQL, HNSW, BM25, OpenCypher & MCP) | `git clone` / `curl` | [agent-skills](https://github.com/originchaindb/agent-skills) |
 | Flagship 4-in-1 Hybrid GraphRAG reference app (SQL + BM25 + HNSW + Cypher + CDC) | `git clone` (`npm run demo`) | [hybrid-graphrag-copilot](https://github.com/originchaindb/hybrid-graphrag-copilot) |
 | ORM Compatibility Kit (Drizzle ORM, Prisma, SQLAlchemy 2.0, Django 5.2) | `git clone` (`npm test` & `pytest`) | [orm-compatibility-kit](https://github.com/originchaindb/orm-compatibility-kit) |
 | 4-Databases-to-1 Migration & ACID Parity Verifier | `git clone` (`npm run migrate:demo`) | [migrate-4-databases-to-1](https://github.com/originchaindb/migrate-4-databases-to-1) |
@@ -125,6 +126,7 @@ Explore production architecture guides, interactive sizing calculators, and zero
 | **Interactive 4-DB vs. Unified Simulator** | 60-record pre-filter vs. post-filter vector recall grid + CDC sync-drift calculator | [Launch simulator](https://blogs.originchaindb.com/four-databases-vs-unified-multimodal-simulator/) |
 | **Interactive Multimodal Token & Latency Calculator** | Vision Transformer patch tokens, KV-cache memory, 150-DPI legibility & database caching | [Launch calculator](https://blogs.originchaindb.com/multimodal-token-and-storage-calculator/) |
 | **Multi-Modal Browser Playground** | Zero-signup interactive SQL, Search DSL, HNSW vector, and OpenCypher sandbox | [Open playground](https://originchaindb.com/playground/?preset=multimodal-rag&src=github-org-profile) |
+| **AI, Hybrid RAG & Multi-Model Database Glossary** | 25 technical definitions, formulas (RRF, HNSW, BM25, OpenCypher), and runnable lookups | [Browse glossary](https://originchaindb.com/glossary) |
 | **What is Multimodal AI, and Why Is It Essential?** | Plain-English intuition, sensory encoders, cross-attention, and database architecture | [Read pillar](https://blogs.originchaindb.com/what-is-multimodal-ai/) |
 | **Why AI Teams Replace Four Databases With One Engine** | Eliminating synchronization lag, post-filter drops, and duplicated access rules | [Read guide](https://blogs.originchaindb.com/replace-four-databases-with-one-multimodal-engine/) |
 | **Architecting Hybrid RAG (BM25 + HNSW + SQL + Cypher)** | Reciprocal Rank Fusion, pre-filtered eligibility, and multi-hop citation lineage | [Read guide](https://blogs.originchaindb.com/hybrid-bm25-vector-sql-and-graph-rag-architecture/) |
