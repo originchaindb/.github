@@ -116,6 +116,21 @@ examples in every language, including schema setup and expected result fields.
 | ORM Compatibility Kit (Drizzle ORM, Prisma, SQLAlchemy 2.0, Django 5.2) | `git clone` (`npm test` & `pytest`) | [orm-compatibility-kit](https://github.com/originchaindb/orm-compatibility-kit) |
 | 4-Databases-to-1 Migration & ACID Parity Verifier | `git clone` (`npm run migrate:demo`) | [migrate-4-databases-to-1](https://github.com/originchaindb/migrate-4-databases-to-1) |
 
+## Architecture guides and interactive simulators
+
+Explore production architecture guides, interactive sizing calculators, and zero-signup sandboxes on the **[OriginChainDB Journal](https://blogs.originchaindb.com/guides-and-simulators/)**:
+
+| Guide or Interactive Tool | Focus | Open |
+| --- | --- | --- |
+| **Interactive 4-DB vs. Unified Simulator** | 60-record pre-filter vs. post-filter vector recall grid + CDC sync-drift calculator | [Launch simulator](https://blogs.originchaindb.com/four-databases-vs-unified-multimodal-simulator/) |
+| **Interactive Multimodal Token & Latency Calculator** | Vision Transformer patch tokens, KV-cache memory, 150-DPI legibility & database caching | [Launch calculator](https://blogs.originchaindb.com/multimodal-token-and-storage-calculator/) |
+| **Multi-Modal Browser Playground** | Zero-signup interactive SQL, Search DSL, HNSW vector, and OpenCypher sandbox | [Open playground](https://originchaindb.com/playground/?preset=multimodal-rag&src=github-org-profile) |
+| **What is Multimodal AI, and Why Is It Essential?** | Plain-English intuition, sensory encoders, cross-attention, and database architecture | [Read pillar](https://blogs.originchaindb.com/what-is-multimodal-ai/) |
+| **Why AI Teams Replace Four Databases With One Engine** | Eliminating synchronization lag, post-filter drops, and duplicated access rules | [Read guide](https://blogs.originchaindb.com/replace-four-databases-with-one-multimodal-engine/) |
+| **Architecting Hybrid RAG (BM25 + HNSW + SQL + Cypher)** | Reciprocal Rank Fusion, pre-filtered eligibility, and multi-hop citation lineage | [Read guide](https://blogs.originchaindb.com/hybrid-bm25-vector-sql-and-graph-rag-architecture/) |
+| **MCP Database Architecture for AI Agents** | Scoped SQL, search, vector, and graph tools via `@originchain-db/mcp-server` | [Read guide](https://blogs.originchaindb.com/mcp-database-architecture-for-ai-agents/) |
+| **VLM Token & Hybrid Retrieval Benchmark Suite** | Zero-dependency Python sizing & recall simulation scripts (`unittest` verified) | [multimodal-token-and-retrieval-benchmarks](https://github.com/originchaindb/multimodal-token-and-retrieval-benchmarks) |
+
 ## Support and contributions
 
 Use the relevant SDK repository's Issues tab for bugs and feature requests.
